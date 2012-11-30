@@ -1,0 +1,1 @@
+pgBadger is a free PostgreSQL log Analyzer © 2012 - Dalibo
