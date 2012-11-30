@@ -1,1 +1,1 @@
-pgBadger is a free PostgreSQL log Analyzer © 2012 - Dalibo
+pgBadger is a free PostgreSQL log Analyzer   /   © 2012 - Dalibo   /   Content available under the [PostgreSQL Licence](http://www.postgresql.org/about/licence/)
