@@ -48,8 +48,8 @@ We need to dispatch the blocks in several sections.
   * Queries that took up the most time
   * Most frequent queries 
   * Normalized Slowest queries
-* Errors
-  * Most frequent events
+* Events
+  * Most frequent errors/events
   * Logs per type
 * Checkpoints
 * Temp Files
