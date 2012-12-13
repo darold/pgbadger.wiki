@@ -194,12 +194,34 @@ For example, we could display only the first 10 lines of a table and let readers
 
 ### 19 Slowest queries 
 
+  * new name :  Slowest individual query
+  * First Key Value :  "Slowest Query :  33 min 17s"
+  * Second Key Value : "Average : 2 min 10s"
+
 ### 20 Queries that took up the most time
+
+  * new name : Time Consuming queries
+  * First Key Value : "Most consuming query : 1 h 34 min 10 s"
+  * Second Key Value : "times executed : 45"
 
 ### 21 Most frequent queries 
 
+  * First Key Value : "Most frequent query : 3 689 times"
+  * Second Key Value : "total duration : 1 h 10 min 47 s"
+
 ### 22 Normalized Slowest queries
+
+  * new name : **TODO** 
+  * First Key Value :  "Slowest Query :  33 min 17s"
+  * Second Key Value : "times executed : 45"
 
 ### 23 Most frequent errors/events
 
+  * First Key Value : "The same error was reported 700 times"
+  * Second Key Value : "total errors found : 2 500"
+
 ### 24 Logs per type
+
+  * new name : log levels
+  *  First Key Value : " 5 745 WARNING messages"
+  * Second Key Value : "among 10 256 messages"
