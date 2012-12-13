@@ -8,8 +8,9 @@ As of version 2.2, pgBadger reports are not structured. The information is displ
 
 The reports contain a list of "items". An item can be a list, a table, a graph or both.
 
-We have currently 16 item :
+We have currently 24 items :
 
+- General info (list)
 - Overall statistics (list)
 - Hourly statistics (table)
 - Queries by seconds (graph)
@@ -28,9 +29,9 @@ We have currently 16 item :
 - Connections per user  (table + graph) 
 - Connections per host  (table + graph)
 - Slowest Queries (table) 
-- Queries that took up the most time [Normalized]  (table) 
-- Most frequent queries [Normalized] (table)  
-- Slowest queries [Normalized]  (table) 
+- Queries that took up the most time / Normalized  (table) 
+- Most frequent queries / Normalized (table)  
+- Slowest queries / Normalized  (table) 
 - Most frequent events  (table) 
 - Logs per type (table + graph)
 
