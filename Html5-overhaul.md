@@ -10,7 +10,7 @@ The reports contain a list of "items". An item can be a list, a table, a graph o
 
 We have currently 24 items :
 
-- General info (list)
+1. General info (list)
 - Overall statistics (list)
 - Hourly statistics (table)
 - Queries by seconds (graph)
@@ -39,32 +39,41 @@ We have currently 24 items :
 
 ### Sections
 
-We need to dispatch the blocks in several sections. 
+We need to dispatch the blocks in 7 sections. 
 
-* Overall 
+A. Overall 
   * Overall statistics 
   * Hourly statistics 
-* Connections 
+B. Connections 
   * Connections per database 
   * Connections per user 
   * Connections per host
-* Sessions
+C. Sessions
   * Sessions per database 
   * Sessions per user 
   * Sessions per host 
-* Queries 
+D. Queries 
   * Slowest queries 
   * Queries that took up the most time
   * Most frequent queries 
   * Normalized Slowest queries
-* Events
+E. Events
   * Most frequent errors/events
   * Logs per type
-* Checkpoints
-* Temp Files
+F. Checkpoints
+G. Temp Files
 
-### Key Value
+### Key Values
 
-For each item a key value must be emphasized. 
+For each item key values must be emphasized. This is a number that aggregates information from an item. For exemple : a percentage, a max value or an average.
+
+There may be several key values for one item : the most important is call "First Key Value", the next one is called "Second Key Value", etc.
 
 ### Tables 
+
+Tables contain too many information. They should be fully displayed only if the readers **ask** for it. 
+
+For example, we could display only the first 10 lines of a table and let readers _expand_ the table if needed.
+
+### Items
+
