@@ -39,7 +39,7 @@ We have currently 24 items :
 
 ### Sections
 
-We need to dispatch the blocks in 7 sections. 
+We need to dispatch the blocks in 6 sections. 
 
 A. Overall 
   * 01 _About_ (list)
@@ -47,23 +47,37 @@ A. Overall
   * 03 Hourly statistics 
 
 B. Connections 
-  * Connections per database 
-  * Connections per user 
-  * Connections per host
+  * 05 Connections per second 
+  * 16 Connections per database 
+  * 17 Connections per user 
+  * 18 Connections per host
+
 C. Sessions
-  * Sessions per database 
-  * Sessions per user 
-  * Sessions per host 
+  * 13 Sessions per database 
+  * 14 Sessions per user 
+  * 15 Sessions per host 
+
 D. Queries 
-  * Slowest queries 
-  * Queries that took up the most time
-  * Most frequent queries 
-  * Normalized Slowest queries
+  * 06 All Queries
+  * 04 Queries per second
+  * 07 SELECT Queries
+  * 08 Write Queries
+  * 12 Queries by type
+  * 19 Slowest queries 
+  * 20 Queries that took up the most time
+  * 21 Most frequent queries 
+  * 22 Normalized Slowest queries
+
 E. Events
-  * Most frequent errors/events
-  * Logs per type
+  * 23 Most frequent errors/events
+  * 24 Logs per type
+
 F. Checkpoints
-G. Temp Files
+  * 10 Checkpoints write buffers (graph)
+  * 11 Checkpoints wal files usage (graph)
+  * 09 Checkpoints (tables)
+
+(G. Temp Files ?)
 
 ### Key Values
 
