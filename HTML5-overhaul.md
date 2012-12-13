@@ -35,9 +35,9 @@ We have currently 24 items :
 - Most frequent events  (table) 
 - Logs per type (table + graph)
 
-## New Design 
+# New Design 
 
-### Sections
+## Sections
 
 We need to dispatch the blocks in 6 sections. 
 
@@ -79,16 +79,16 @@ F. Checkpoints
 
 (G. Temp Files ?)
 
-### Key Values
+## Key Values
 
 For each item key values must be emphasized. This is a number that aggregates information from an item. For exemple : a percentage, a max value or an average.
 
 There may be several key values for one item : the most important is call "First Key Value", the next one is called "Second Key Value", etc.
 
-### Tables 
+## Tables 
 
 Tables contain too many information. They should be fully displayed only if the readers **ask** for it. 
 
 For example, we could display only the first 10 lines of a table and let readers _expand_ the table if needed.
 
-### Items
+## Items
