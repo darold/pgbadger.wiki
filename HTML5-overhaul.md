@@ -10,7 +10,7 @@ The reports contain a list of "items". An item can be a list, a table, a graph o
 
 We have currently 24 items :
 
-1. General info (list)
+1. _About_ (list)
 - Overall statistics (list)
 - Hourly statistics (table)
 - Queries by seconds (graph)
@@ -42,8 +42,10 @@ We have currently 24 items :
 We need to dispatch the blocks in 7 sections. 
 
 A. Overall 
-  * Overall statistics 
-  * Hourly statistics 
+  * 01 _About_ (list)
+  * 02 Overall statistics 
+  * 03 Hourly statistics 
+
 B. Connections 
   * Connections per database 
   * Connections per user 
@@ -76,4 +78,3 @@ Tables contain too many information. They should be fully displayed only if the 
 For example, we could display only the first 10 lines of a table and let readers _expand_ the table if needed.
 
 ### Items
-
