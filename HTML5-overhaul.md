@@ -41,9 +41,10 @@ We have currently 24 items :
 
 We need to dispatch the blocks in 6 sections. 
 
-A. Overall 
+A. Overview 
   * 01 _About_ (list)
   * 02 Overall statistics 
+  * 04 Queries per second
   * 03 Hourly statistics 
 
 B. Connections 
@@ -59,7 +60,6 @@ C. Sessions
 
 D. Queries 
   * 06 All Queries
-  * 04 Queries per second
   * 07 SELECT Queries
   * 08 Write Queries
   * 12 Queries by type
@@ -92,3 +92,114 @@ Tables contain too many information. They should be fully displayed only if the 
 For example, we could display only the first 10 lines of a table and let readers _expand_ the table if needed.
 
 ## Items
+
+### 01 About
+
+  * current name : NONE
+  * new name : About
+  * First Key Value : "FROM 2012-12-11 11:00:00"
+  * Second Key Value : "TO 2012-12-12 11:00:00"
+
+### 02 Overall statistics
+
+  * current name : Overall statistics
+  * new name : Global stats
+  * First Key Value : "14 499 queries"
+  * Second Key Value : "in 4h56m"
+
+### 03 Hourly statistics
+
+  * current name : Hourly statistics
+  * new name : General Activity
+
+### 04 Queries per second
+
+  * current name :  Queries per second
+  * new name : SQL Traffic
+  * First Key Value : "Query Peak : 111 queries/s"
+
+### 05 Connections per second 
+
+  * current name :  Connections per second
+  * new name : Simultaneous connections
+  * First Key Value : "Connection Peak : 200 connections" 
+  * Second Key Value : "Date : 2012-12-11 11:00:00"
+
+### 06 All Queries
+
+**TODO**
+
+### 07 SELECT Queries
+ 
+  * current name :  SELECT Queries
+  * new name : SELECT
+  * First Key Value :  "Peak : 1500 SELECT queries" 
+  * Second Key Value : "Date : 2012-12-11 11:00:00"
+
+### 08 Write Queries
+ 
+  * current name :  Write Queries
+  * new name : INSERT / UPDATE / DELETE
+  * First Key Value :  "Peak : 2000 UPDATE queries" 
+  * Second Key Value : "Date : 2012-12-11 11:00:00"
+
+### 09 Checkpoints
+
+  * current name : NONE
+  * new name : Checkpoint Activity
+
+### 10 Checkpoints write buffers 
+
+  * First Key Value :  "Peak : 2400 buffers" 
+  * Second Key Value : "Date : 2012-12-11 11:00:00"
+
+### 11 Checkpoints WAL files usage
+
+  * First Key Value :  "Peak : 2400 recycled WAL files" 
+  * Second Key Value : "Date : 2012-12-11 11:00:00"
+
+### 12 Queries by type 
+
+  * First Key Value :  "SELECT : 48%"
+
+### 13 Sessions per database 
+
+  * First Key Value :  "Most Popular db : foo"
+  * Second Key Value : "Total duration : 281 days 18 hours 8 min"
+
+### 14 Sessions per user 
+
+  * First Key Value :  "Main user : bar"
+  * Second Key Value : "Total duration : 281 days 18 hours 8 min"
+
+### 15 Sessions per host 
+
+  * First Key Value :  "Main host : 10.0.0.42"
+  * Second Key Value : "Total duration : 281 days 18 hours 8 min"
+
+### 16 Connections per database 
+
+  * First Key Value :  "Most Popular db : foo"
+  * Second Key Value : "135 456 connections"
+
+### 17 Connections per user 
+
+  * First Key Value :  "Main user : bar"
+  * Second Key Value : "Total : 4 019 132 connections"
+
+### 18 Connections per host 
+
+  * First Key Value :  "Main host : 10.0.0.42"
+  * Second Key Value : "Total : 4 019 132 connections "
+
+### 19 Slowest queries 
+
+### 20 Queries that took up the most time
+
+### 21 Most frequent queries 
+
+### 22 Normalized Slowest queries
+
+### 23 Most frequent errors/events
+
+### 24 Logs per type
