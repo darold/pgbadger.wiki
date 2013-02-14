@@ -1,10 +1,10 @@
 # Welcome to the pgBadger wiki!
 
-## Articles and Blog posts
+## Packages
 
-* Using pgbadger to monitor your PostgreSQL activity : 
-  - http://www.antelink.com/blog/using-pgbadger-monitor-your-postgresql-activity.html
- 
+* RPM :
+* DEB (Ubuntu) :
+* DEB (Debian) : 
 
 ## Features Under Development
 
@@ -13,4 +13,5 @@
 
 ## Advocacy
 
+* [[Articles]] 
 * [[New logo]]
