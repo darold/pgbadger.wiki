@@ -14,5 +14,5 @@
 
 ## Advocacy
 
-* [[Articles]] 
+* [[Articles]] and [[Slides]]
 * [[New logo]]
