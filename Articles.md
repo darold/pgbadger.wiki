@@ -1,3 +1,6 @@
+* **Mar. 12, 2013** : pgBadger 3 : How to use the parallel mode
+  * http://blog.taadeem.net/index.php?post/2013/03/12/pgBadger-3-%3A-How-to-use-the-parallel-mode
+
 * **Dec. 12, 2012** : Using pgbadger to monitor your PostgreSQL activity : 
   * http://www.antelink.com/blog/using-pgbadger-monitor-your-postgresql-activity.html
 
