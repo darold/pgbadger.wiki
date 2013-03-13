@@ -1,5 +1,7 @@
 # Welcome to the pgBadger wiki!
 
+ * [[How to Contribute]]
+
 ## Packages
 
 * RPM : http://yum.postgresql.org
