@@ -1,4 +1,3 @@
-
 * **Mar. 19, 2103** : Simple PostgreSQL monitoring with pgBadger
   * http://scriptogr.am/mattk/post/simple-postgresql-monitoring-with-pgbadger
 
@@ -16,6 +15,12 @@
 
 * **Aug. 12, 2012** : Postgres: pgbadger sneaking in log files for you
   * http://michael.otacoo.com/postgresql-2/postgres-pgbadger-sneaking-in-log-files-for-you/
+
+---
+
+* **Aug. 2, 2012** : Tweaking PostgreSQL logs for pgBadger
+  * http://penningpence.blogspot.fr/2012/08/changing-postgresql-logs-for-pgbadger.html
+
 
 ----
 
