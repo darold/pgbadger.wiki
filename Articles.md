@@ -8,6 +8,11 @@
 
 ---
 
+* **Feb. 14, 2013** : pgBadger : No! I'm not a fouine, I'm a badger! (Russian)
+  * http://www.thislinux.org/2013/02/pgbadger-no-im-not-fouine-im-badger.html
+
+---
+
 * **Dec. 12, 2012** : Using pgbadger to monitor your PostgreSQL activity : 
   * http://www.antelink.com/blog/using-pgbadger-monitor-your-postgresql-activity.html
 
