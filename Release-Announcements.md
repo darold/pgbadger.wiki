@@ -1,7 +1,6 @@
-
 ## Announce
 
-* [[20131031-pgBadger v4]]
+* [[20131031-pgBadger v4]] / [[20131031-pgBadger v4 Français]] 
 
 
 ## Broadcast
