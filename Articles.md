@@ -1,4 +1,4 @@
-* **Mar. 19, 2103** : Simple PostgreSQL monitoring with pgBadger
+* **Mar. 19, 2013** : Simple PostgreSQL monitoring with pgBadger
   * http://scriptogr.am/mattk/post/simple-postgresql-monitoring-with-pgbadger
 
 ---
